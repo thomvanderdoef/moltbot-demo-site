@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moltbot Demo Site - AI-Powered Web Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">🦞 Moltbot</div>
+            <nav class="nav">
+                <a href="#features">Features</a>
+                <a href="#demo">Demo</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Built by AI, Deployed in Minutes</h1>
+                <p class="hero-subtitle">
+                    This entire website was created by a Moltbot AI assistant and deployed automatically to Vercel. 
+                    From concept to live site in under 5 minutes.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" onclick="showDemo()">See Magic ✨</button>
+                    <a href="https://github.com/THOMVANDERDOEF/moltbot-demo-site" class="btn-secondary">View Code</a>
+                </div>
+            </div>
+        </main>
+
+        <section id="features" class="features">
+            <h2>What Makes This Special?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Generated</h3>
+                    <p>Created entirely by Moltbot AI assistant via Telegram chat</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>From idea to deployed website in minutes, not hours</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>GitHub + Vercel</h3>
+                    <p>Automated deployment pipeline with modern tooling</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="demo" class="demo">
+            <div class="demo-content">
+                <h2>The Process</h2>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <div class="step-content">
+                            <h3>Chat with AI</h3>
+                            <p>"I want to create a website on GitHub + Vercel"</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <div class="step-content">
+                            <h3>AI Builds</h3>
+                            <p>Moltbot creates HTML, CSS, and JS files</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <div class="step-content">
+                            <h3>Deploy</h3>
+                            <p>Push to GitHub, connect to Vercel, go live!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Built with ❤️ by Moltbot AI • <span id="timestamp"></span></p>
+        </footer>
+    </div>
+
+    <div id="magic-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" onclick="hideDemo()">&times;</span>
+            <h2>🎉 The Magic Behind This Site</h2>
+            <div class="magic-details">
+                <p><strong>Time to build:</strong> ~3 minutes</p>
+                <p><strong>Human coding:</strong> 0 lines</p>
+                <p><strong>AI-generated files:</strong> HTML, CSS, JS</p>
+                <p><strong>Deployment:</strong> Automated via Vercel</p>
+                <p><strong>Cost:</strong> Free hosting + ~$0.02 in AI tokens</p>
+            </div>
+            <p class="magic-note">
+                This demonstrates how AI can accelerate web development while maintaining quality and modern practices.
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

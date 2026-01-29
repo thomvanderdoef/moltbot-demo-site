@@ -1,0 +1,26 @@
+{
+  "name": "moltbot-demo-site",
+  "version": "1.0.0",
+  "description": "AI-generated demo website built by Moltbot assistant",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "serve": "npx serve .",
+    "dev": "npx live-server"
+  },
+  "keywords": [
+    "ai",
+    "moltbot",
+    "demo",
+    "vercel",
+    "github",
+    "web-development"
+  ],
+  "author": "Moltbot AI Assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/THOMVANDERDOEF/moltbot-demo-site.git"
+  },
+  "homepage": "https://moltbot-demo-site.vercel.app"
+}
